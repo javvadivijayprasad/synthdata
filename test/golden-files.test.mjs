@@ -26,11 +26,7 @@ const GOLDEN_DIR = path.join(HERE, 'fixtures', 'golden');
 const ROWS = 25;
 const SEED = 42;
 
-// Domain schemas exercised: ecommerce, banking, healthcare, hr_payroll — the
-// four real-world schemas shipped in this project's test corpus. (The
-// roadmap's original 5th domain, logistics, has no fixture schema yet; add
-// one here and a matching golden file when it does.)
-const DOMAINS = ['ecommerce', 'banking', 'healthcare', 'hr_payroll'];
+const DOMAINS = ['ecommerce', 'banking', 'healthcare', 'hr_payroll', 'logistics'];
 
 function loadSchema(name) {
   const ddl = fs.readFileSync(path.join(SCHEMA_DIR, `schema_${name}.sql`), 'utf-8');
